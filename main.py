@@ -19,7 +19,7 @@ from aiogram.dispatcher.middlewares.base import BaseMiddleware
 # ==========================================
 # CONFIGURATION & ENVIRONMENT
 # ==========================================
-BOT_TOKEN = os.getenv("8584882529:AAGFmysFasQVrhxJ6ojS1PNBDYe5W6D-CCU")
+BOT_TOKEN = os.getenv("8584882529:AAErLYIedjvIfY15mgd8w9pTv-unpCpciZ0")
 ADMIN_ID = os.getenv("ADMIN_ID")
 
 if not BOT_TOKEN:
