@@ -1,2 +1,2 @@
-aiogram
-psutil
+aiogram>=3.3.0
+
