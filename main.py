@@ -14,12 +14,12 @@ from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, InlineKeyboardMar
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 from aiogram.dispatcher.middlewares.base import BaseMiddleware
-
 # ==========================================
 # CONFIGURATION & ENVIRONMENT
 # ==========================================
-BOT_TOKEN = os.getenv("8798754366:AAEOwRHF-Fk1s1lWdCd1Ok-tttvJwEqBXww")
-ADMIN_ID = os.getenv("ADMIN_ID")
+BOT_TOKEN = "8798754366:AAEOwRHF-Fk1s1lWdCd1Ok-tttvJwEqBXww"
+ADMIN_ID = 0
+
 
 if not BOT_TOKEN:
     sys.exit("Error: BOT_TOKEN environment variable is missing.")
